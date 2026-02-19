@@ -1,0 +1,105 @@
+* {
+
+  
+  margin: 0;
+  padding: 0;
+
+}
+
+body{
+  background-color: rgb(35, 32, 33);
+  color: white;
+  margin: 20px;
+}
+
+
+
+.container{
+  margin: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 100px;
+}
+
+.card{
+  height: 500px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(101, 92, 92, 0.407);
+  border-radius: 20px;
+
+}
+
+
+
+img {
+  
+  width:330px;
+  margin:10px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.headings{
+  margin: 0px 13px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.headings *{
+  padding: 2px;
+}
+
+.headings h6{
+  color: rgb(172, 171, 169);
+}
+.card p{
+  padding: 2px;
+   margin: 0px 13px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+   
+}
+
+.details{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+.details *{
+  background-color: rgb(123, 118, 118);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  
+
+}
+.details div{
+  padding: 5px;
+margin: 5px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-weight: 900;
+width:150px;
+}
+.inner{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+}
+button{
+   padding: 10px;
+   margin: 5px 18px;
+   border-radius: 20px;
+   border: none;
+   background-color: black;
+   color: white;
+   font-weight: 900;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+
+}
